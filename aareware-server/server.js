@@ -51,7 +51,7 @@ setTimeout(() => zlib.gzip(page, { level: 6 }, (err, buf) => { if (!err) pageGz 
 // hq-trucks.js (the Renault and KrAZ trucks, ~3.5 MB), hq-houses.js (the Konkan house models and the clay-tile / plaster surface textures, ~3.5 MB) and hq-hat.js (the Hatkhamba props: poles, lamps, barriers, cones, boxes, shutters, fence and the road-paint / concrete pictures, ~6 MB).
 // All are optional: without them the game keeps its plainer ground and sky, has no ground cover or bushes / boulders, no trucks, and only the older house models. The page asks for them once the game is running.
 // Same treatment as the page: gzip in the background, ETag so a returning visitor gets "304 not modified".
-const PACK_FILES = ['hq-ground.js', 'hq-veg.js', 'hq-trucks.js', 'hq-houses.js', 'hq-hat.js', 'hq-zx6r.js', 'hq-z750.js'];
+const PACK_FILES = ['hq-ground.js', 'hq-veg.js', 'hq-trucks.js', 'hq-houses.js', 'hq-hat.js', 'hq-zx6r.js', 'hq-z750.js', 'hq-water.js'];
 const packs = {};
 for (const name of PACK_FILES) {
   try {
@@ -98,6 +98,8 @@ const rooms = new Map();
 let nextId = 1;
 
 const num = (v, lo, hi, d = 0) => (typeof v === 'number' && isFinite(v) ? Math.min(hi, Math.max(lo, v)) : d);
+// a heading, wrapped into -PI..PI (clamping it turned a car that had driven a few loops sideways or backwards on everyone else's screen)
+const wrapAng = (a) => { a = (a + Math.PI) % (2 * Math.PI); if (a < 0) a += 2 * Math.PI; return a - Math.PI; };
 // A driver's state is split in two. `fix` rarely changes (name, car, paint, time of day, weather) and is sent to each recipient once
 // and again only when it changes; `dyn` is the motion and is sent every tick. A client may leave the fix fields out of a message,
 // the server then keeps the previous values. Zero-valued extras are left out of the wire format (clients read a missing one as 0).
@@ -112,9 +114,13 @@ function clean(s, name, prev) {
     tt: has('tt') ? num(s.tt, 0, 4e12) : prev ? prev.tt : 0,
     wx: has('wx') ? (s.wx ? 1 : 0) : prev ? prev.wx : 0,                  // shared weather: 0 clear / 1 rain
     wt: has('wt') ? num(s.wt, 0, 4e12) : prev ? prev.wt : 0,              // stamp of whoever pressed last
+    dd: has('dd') ? (s.dd ? 1 : 0) : prev ? prev.dd : 0,                  // a destination marked on the map (shared with the room)
+    dx: has('dx') ? Math.round(num(s.dx, -1400, 1500)) : prev ? prev.dx : 0,
+    dz: has('dz') ? Math.round(num(s.dz, -3400, 4600)) : prev ? prev.dz : 0,
+    o: has('o') ? cleanGear(s.o) : prev ? prev.o : '',                      // the rider's gear colours (v1.32): three rrggbb or '-' joined by '|'
   };
   const dyn = {
-    x: num(s.x, -1400, 1500), y: num(s.y, -50, 300), z: num(s.z, -3400, 4600), h: num(s.h, -10, 10),
+    x: num(s.x, -1400, 1500), y: num(s.y, -50, 300), z: num(s.z, -3400, 4600), h: wrapAng(num(s.h, -1e4, 1e4)),
     vx: num(s.vx, -150, 150), vz: num(s.vz, -150, 150), w: num(s.w, -12, 12),
     q: Math.round(num(s.q, 0, 2e9)), ct: num(s.ct, 0, 4e12),     // sequence number + the sender's own clock: lets clients interpolate smoothly
     v: num(s.v, -120, 120), st: num(s.st, -1, 1), rp: Math.round(num(s.rp, 0, 14000)), e: s.e ? 1 : 0,
@@ -127,7 +133,8 @@ function clean(s, name, prev) {
   if (s.b) dyn.b = 1;
   return { fix, dyn };
 }
-const FIX_KEYS = ['n', 'c', 'p', 'ts', 'tt', 'wx', 'wt'];
+const FIX_KEYS = ['n', 'c', 'p', 'ts', 'tt', 'wx', 'wt', 'dd', 'dx', 'dz', 'o'];
+const cleanGear = (o) => (typeof o === 'string' && /^([0-9a-fA-F]{6}|-)(\|([0-9a-fA-F]{6}|-)){2}$/.test(o) ? o : '');
 const cleanName = (n) => String(n || 'Driver').replace(/[^\p{L}\p{N} _.\-]/gu, '').trim().slice(0, 14) || 'Driver';
 const send = (ws, o) => { if (ws.readyState === 1) { try { ws.send(JSON.stringify(o)); } catch (e) { /* closed */ } } };
 const broadcast = (r, o, exceptId) => { const m = JSON.stringify(o); for (const [id, p] of r.players) if (id !== exceptId && p.ws.readyState === 1) { try { p.ws.send(m); } catch (e) { /* closed */ } } };

@@ -13,7 +13,7 @@ changed for the game (optimised, re-textured, recoloured), which the licences as
 | Hapus F1 V12 (garage car) | McLaren F1 1993 | Alex.Ka. | CC BY-NC 4.0 (non-commercial only) |
 | Chiplun Classic 750 (garage bike, also in the traffic) | Honda CB 750 F Super Sport 1970 | Alex.Ka | CC BY 4.0 |
 | Ratnagiri Rocket 600 (garage bike) | Kawasaki Ninja ZX-6R | valvetin | CC BY 4.0 |
-| Drivers and riders (every car, the bike, the traffic bike); the player's rider is skinned and animated at run time; the suit picture is recoloured (black panels repainted blue) | Rider | PropShop (syedabbas0815) | CC BY 4.0 |
+| Drivers and riders (every car, the bike, the traffic bike); the player's rider is skinned and animated at run time; the suit picture is recoloured (black panels repainted blue), and the suit, helmet and gloves can be repainted in the game | Rider | PropShop (syedabbas0815) | CC BY 4.0 |
 | The player's rider on foot: walking, running, turning, idling, looking round (Mixamo clips retargeted onto the rider's skeleton and packed into one small file) | Mixamo animations: Walking, Slow Run, Fast Run, Idle, Breathing Idle, Happy Idle, Bored, Looking Around, Arm Stretching, Neck Stretching, Left Turn, Left Turn 90, Right Turn, Right Turn 90, Walking Turn 180, Run To Stop, Start Walking, strafes | Adobe Mixamo | Mixamo terms (free to use in projects, commercial or not; the animations may not be passed on as a stand-alone library) |
 | City bus in the traffic and parked (red and black) | Indian Bus 1 | Oren garage | CC BY 4.0 |
 | Box truck in the traffic | Carrier Truck Renault Premium DXI 440 | Max | CC BY 4.0 |
@@ -44,7 +44,12 @@ changed for the game (optimised, re-textured, recoloured), which the licences as
 | Forest floor (`hq-ground.js`): leaf litter under the groves, wet mud with leaves on the soil, a second sand on the beaches | leaves_forest_ground, brown_mud_leaves_01, coast_sand_04 (2K, reduced to 1024 and 512) | Poly Haven (polyhaven.com) | CC0 |
 | Fallen dry branches (piles in the groves, along the verges, driftwood on the beaches) and patches of pebbly sand (`hq-veg.js`) | dry_branches_medium_01, sand_rocks_small_01 (2K, simplified and repacked) | Poly Haven (polyhaven.com) | CC0 |
 | Cliff and rock surfaces on steep ground (`hq-ground.js`) | cliff_side, rock_boulder_cracked, rock_pitted_mossy, coast_sand_rocks_02 (2K, reduced to 1024 and 512) | Poly Haven (polyhaven.com) | CC0 |
-| Broadleaf trees (forests, roadsides, the fort) | Realistic Trees Pack of 2 Free (two trees) and More Realistic Trees Free! (two trees) | Nicholas-3D | CC BY 4.0 |
+| Broadleaf trees (forests, roadsides, the fort; `assets/pearA-C.glb`, since 1.34.0, foliage rebuilt as leaf-cluster cards) | Bradford Pear tree collection (three of its five trees) | PANDORA-Land (CGTrader, free model) | CGTrader Royalty Free licence |
+| Pines in the casuarina groves and on the high ground (`assets/conA.glb`, `conB.glb`, since 1.34.0) | Conifer tree pack (two of its three pines) | CGTrader free model (author as listed on the model page) | CGTrader Royalty Free licence |
+| Tall pines on the high ground and the Nivali plateau (`assets/mpine.glb`, since 1.34.0; trunk and branches, wearing the conifer pack's needles) | Conifer - Macedonian pine | Unixium-FR (CGTrader, free model) | CGTrader Royalty Free licence |
+| Second bamboo clump (`assets/bambooB.glb`, since 1.34.0; five culms, leaf-cluster cards) | JA14 Phyllostachys nigra 'Henonis' (2021 PBR Hachiku Bamboo collection) | Xfrog (CGTrader, free model) | CGTrader Royalty Free licence |
+| Animated water surface: river, streams, the Sapteshwar kund and pond (`hq-water.js`, since 1.34.0) | Seamless looping waves heightmaps (set 3, 25 of its 100 frames, turned into normal maps) | OpenGameArt.org | CC0 |
+| River and temple-kund ambience loops (`hq-water.js`, since 1.34.0) | river_sound, near_kund_sound (supplied by the game's owner; trimmed, levelled, looped) | supplied with the project | as supplied |
 | Large shade trees ("banyan") | Tree GN | TechArtBGN | CC BY 4.0 |
 | Mango trees (roadsides, villages, the Hatkhamba junction; `assets/mango.glb`) | Mango Tree | stealth86 | CC BY 4.0 |
 | Bamboo clumps (verges, the Hatkhamba junction; `assets/bamboo.glb`) | bamboo | evolveduk | CC BY 4.0 |

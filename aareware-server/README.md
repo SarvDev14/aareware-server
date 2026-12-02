@@ -162,6 +162,135 @@ a player presses **Join voice chat**.
 
 ## What is new in this version
 
+- **1.35.0: Ratnadurg Killa and the Bhagwati Mandir rebuilt.** The headland north of Mirya was redrawn from Street View along the fort road and Google's
+  3D view. Its layout was traced and scaled to 0.42 so it fits between the coastal road and the sea.
+  **The land.** The top is a flat plateau of red laterite with patches of dry grass, about 48 m above the sea. The edge drops in steep dark cliffs to a
+  rocky shelf at sea level, with boulders, rocks on the cliff faces and a few sea stacks offshore. The south and east slopes are forest and scrub with
+  casuarina clumps.
+  **The roads.** *Ratnadurg Killa Road* leaves the coastal road at a square fork. It climbs through the forest between laterite walls on a narrow unpainted
+  lane with red dust at its edges, passes Ratnadurga Shivsrushti, and comes out on the open plateau. It runs past the Killa View point to the car park at the
+  fort gate, with poles and street lamps along the top. *Bhagwati Mandir Road* is a short climb from the coastal road straight to the same car park.
+  *Alphonso Agro Resort Lane* is a small lane off the killa road. Boards on the coastal road read BHAGWATI MANDIR and RATNADURG KILLA, and the map names the
+  fort, the temple, the view point and Shivsrushti.
+  **The fort.** Black stone ramparts and bastions run along the cliff edge. A stepped path goes up from the car park, with its stalls and parked cars, to the
+  gateway and the Bhagwati temple's courtyard. The lighthouse stands on the bastion at the tip.
+  **Around it.** The Killa View point has a railing and a sign. Shivsrushti has walls, a gate, a bronze statue, ring gardens and a flag. There are also an
+  orchard, a pond, houses along the road and the resort's lodges.
+  **Also.** The road works on the coastal road no longer start just after a road fork.
+  **Files.** Only `public/index.html` changed (about 24.1 MiB, still under GitHub's 25 MiB browser-upload limit). Upload it on its own; everything else
+  stays as in 1.34.0.
+
+- **1.34.0: new trees, traffic on NH 66, flowing water and water sounds.**
+  **Trees.** The four broadleaf trees with big flat leaves and red trunks (rtreeA-D) are gone. The broadleaf forest is now three Bradford pears (CGTrader,
+  PANDORA-Land) and the mango, with the banyan as before. The pears' foliage is built from pictures of their real leaves at real size, so the crowns look leafy
+  instead of plated. The casuarina groves and the high ground now mix the old pine with two pines from the Conifer tree pack. On the hill tops and the Nivali
+  plateau there is also a tall Macedonian pine (Unixium-FR). Half the bamboo clumps are a new five-culm clump (Xfrog's Phyllostachys nigra 'Henonis'). The pear
+  and pine trunks keep the grey-brown of their bark scans, and the mango's trunk is dark grey-brown instead of red.
+  **Traffic.** NH 66 has its own traffic now: cars, buses, trucks and bikes. They join the coastal road just before Hatkhamba, take the arm, cross the railway,
+  go across the Nivali plateau, down the ghat and over the Baw Nadi bridge, and turn left on to the Sapteshwar Road. Where they share the coastal road with the
+  other traffic, each stream of traffic brakes for the other.
+  **Water.** The Bav, its streams, the Sapteshwar kund and the pond below it use animated wave maps (OpenGameArt, CC0). The ripples move and change all the time,
+  and on the river and the streams they are carried downstream. The gomukh's spout, the trickles from the seven niches and the pond's overflow are white streaks
+  of water running down.
+  **Sound.** Near the Bav and its streams you hear the river, and at the temple you hear water pouring into the kund. Both fade with distance and are quieter
+  from inside the car.
+  **Files.** Three things changed: `public/index.html` (about 24.0 MiB, still under GitHub's 25 MB browser-upload limit), **one new file, `public/hq-water.js`
+  (about 1.7 MB), and `server.js`** (one line: `hq-water.js` is added to the list of pack files the server will send; without it the file would answer 404).
+  Upload all three. If `hq-water.js` is missing, the game still runs: the water keeps its old ripples and there are no water sounds.
+
+- **1.33.0: NH 66 to the Bav river and the Sapteshwar Mandir.** The map reaches 1.7 km further east (it is now 4.1 x 7.2 km).
+  **The road.** The NH 66 arm at Hatkhamba Thita is open now: no barricade, no truck across it, and its boards say SANGAMESHWAR · SAPTESHWAR. It runs north for a
+  kilometre as before, then turns east and crosses the Konkan Railway on an overbridge (a concrete deck over the cutting, about 7.5 m above the rails). After that it
+  runs over the Nivali laterite plateau (open scrub, a few trees) and down the **Nivali ghat**: four legs along the escarpment and three hairpin bends, about 105 m
+  down, with guardrails over the drops, chevron boards round the hairpins, hairpin boards and km stones. At the foot it crosses the flood plain to the **Baw Nadi bridge**:
+  about 200 m of deck on piers over the Bav river, with railings and name plates (बाव नदी पूल). There are no houses anywhere between Hatkhamba and the river.
+  **Over the bridge** the road forks. To the right, the Devrukh road is closed a little way on (ROAD UNDER CONSTRUCTION: barricades, jersey blocks, cones, heaps of
+  earth and a dumper). To the left, the **Sapteshwar road** runs about 1.8 km through dense forest. It follows the river, climbs over a forested spur, crosses
+  two streams on small bridges and winds up the Sapteshwar stream's valley to the temple's car park.
+  **Sapteshwar Mandir.** It stands in a forest clearing at the head of the stream. The laterite kund has steps down to the water on three sides. Across its back is a
+  moss-grown laterite wall with a row of **seven arched niches**, each with a trickle of water (the seven springs the place is named for), and a corner turret with a
+  stepped top at each end. A stone gomukh pours into the tank. The overflow falls into a larger, moss-walled pond below, which drains into the stream. On the north
+  side is the small mandir: pink and yellow walls, blue trim, a Mangalore-tile roof on a verandah of pillars, and a saffron flag. There is also a Nandi, a tulsi
+  vrindavan, an information board, and mango trees, a banyan and bamboo round the clearing. Everything is built from the game's laterite, paving and tile textures.
+  **Water.** The Bav and its two streams have rippled water that flows downstream. Driving into deep water pulls you out, as at sea.
+  **Forest.** About 11,000 trees and 3,800 bushes along the new roads and round the temple, and the hills beyond read green from afar.
+  **Map.** The river, the streams and the new roads are on the map, with Sapteshwar Mandir and Baw Nadi Bridge as places, and Nivali Ghat and the Nivali plateau as areas.
+  **Notes.** There are no street lights out there, so it is dark at night, and the traffic does not drive the new roads yet (1.34.0 adds it). The bigger map takes a little longer
+  to load, and the extra trees cost some frame rate on slow phones.
+  **Files.** Only `public/index.html` changed. (If you have not uploaded 1.32.0 yet, upload its `server.js` too: it is in this pack.)
+
+- **1.32.1: matte tyres, and the bikes no longer go whitish from behind.** Riding towards a low sun (golden hour, dusk), the back of a bike turned pale and the rear tyre
+  glowed whitish-blue, while the side view looked fine. The cause was the sky reflection: from the chase camera you see the bike's upward-facing surfaces (tail, seat,
+  tyre tread), and they mirror the sky ahead, which is the bright part round the sun.
+  **Tyres** on every vehicle (your car or bike, traffic, parked cars, buses, trucks, and the far-away wheel discs) are now matte rubber: no sky reflection and no sun
+  glint. Only the tyre itself is affected; rims, spokes, brake discs and chrome keep their shine.
+  **Bikes** reflect much less of the sky on their paint, plastics and seat (about 40% of before). Chrome and alloy keep most of theirs, so they still look like metal.
+  Car paint is unchanged.
+  **Files.** Only `public/index.html` changed. (If you have not uploaded 1.32.0 yet, upload its `server.js` too: it is in this pack.)
+
+- **1.32.0: rider gear colours.** The racing-suit rider stays (the MakeHuman character and clothes shop were tried and removed for now). In the menu (Esc), on the
+  **Vehicle** page, a new **Rider gear** section has three rows of swatches: **Suit** (the whole suit, including the blue panels on the boots), **Helmet** and **Gloves**.
+  Each row has an "original" swatch (ringed), a palette of colours, and a rainbow swatch that opens a colour picker for any colour. Gloves default to "same as the suit".
+  The colour change is painted in the shader on the existing textures, so the shading, creases, logos, accent stripes and the dark visor stay as they were. It works on the
+  bike rider, the drivers of the Pony and every car, and in the chai break. Your choice is saved in the browser.
+  **Traffic** riders and drivers now wear a mix of colours. **Online:** other drivers in your room see your colours (this needs the new `server.js`).
+  **Files.** `public/index.html` and `server.js` changed. No new packs.
+
+- **1.31.0: chai breaks at the petrol pumps.** Three pumps now have a chai tapri beside their shop: Ware Fuel, Ganpatipule Fuel and the HP pump at Hatkhamba. Each is a small
+  tin-roofed stall ("Amruttulya") with a blue tarpaulin awning on bamboo poles, a counter with a big pan of chai steaming on the stove, a kettle, a tray of cutting-chai glasses,
+  biscuit jars, a string of snack packets, a bench and two red plastic chairs, and a tube light for the evening. Stop in front of one and press **F** (on a phone, tap the
+  prompt) for a cutting chai, on a bike or in any car.
+  **The animation** (about 17 seconds, filmed by a slow cinematic camera with letterbox bars; the driving HUD fades out). A rider takes a hand off the bar, flips the helmet's
+  visor up (behind it, a dark balaclava with the eyes showing) and reaches for the glass, comes back with it steaming, blows on it and takes three sips. The glass tips further,
+  and the head goes back further, each time. The tea level drops, and the steam thins as it cools. Between sips he looks round. Then he hands the glass back, pulls the
+  visor down and takes the grip again. There are sounds for the slurps, the blowing and the glass. In a car the camera cuts to the passenger seat and watches the driver from
+  there, with the stall through his window. The three cars without an animated driver of their own borrow the Alibag Pony's for the break.
+  The bike is filmed from behind, on the side away from the stall so the stall is the backdrop, and the rider drinks with the hand on that side.
+  **Leaving early:** any throttle, brake or steering cuts it short. The glass goes back and the visor comes down at once.
+  It all runs on the existing rider rig: the riding animations are unchanged when no chai is being drunk (the rig only gained hooks that do nothing until the chai uses them).
+  **Files.** Only `public/index.html` changed.
+
+- **1.30.1: the Hatkhamba median stays red at any distance, it has a real red-soil texture, plants keep off the tarmac, and the thin dark line along the bottom of the screen is gone.**
+  **Median.** The carriageway under each median is one wide road surface drawn slightly "in front" of the terrain (a depth offset, so the two never flicker). That offset grows with
+  distance, and past about 60 m it pulled the road in front of the soil, which is only 20 cm higher, so the red strip disappeared and came back only close up. The soil, its
+  black-and-white kerbs and the stones on it now have a slightly stronger offset of their own and always win against the road under them. The soil is textured with the same red
+  laterite as the ground: the HD Poly Haven laterite when the HD ground is loaded, otherwise the soil texture's grain over the red.
+  **Grass and weeds on the road.** Every clump of ground cover spreads its plants over a circle of 1.25 to 1.6 m (times its size), but it was only kept 0.25 to 0.5 m from the
+  edge of the road, so a clump beside the road laid half its grass and weeds across the asphalt (most visible at Insane, where the ground cover is densest). Near the edge a
+  clump is now shrunk until it just reaches the tarmac (short grass on the shoulder, taller further out), or left out if it would be tiny. The same applies round parking
+  areas and fuel stations. The distance to the tarmac is also now measured to every road nearby rather than only the road with the nearest centre line, which was wrong at
+  junctions. Bushes, rocks, fallen branches and tree trunks get the same last check before they are planted.
+  **Dark line at the bottom.** The 3D view was sized to the window's height in whole CSS pixels. Inside the Claude app, and in phone browsers whose viewport is a fraction of a
+  pixel taller, that left a sliver of the dark page background showing as a line along the bottom of the screen, under the pedals. The view is now pinned to the whole screen.
+  **Files.** Only `public/index.html` changed (`server.js` is the same as 1.30.0).
+
+- **1.30.0: the map (M), shared destinations with a route, the Amba ghat back in its new place, a Low graphics mode, and fixes for remote car headings, the Kasheli deck and plants on slopes.**
+  **Map.** **M** (or a tap on the minimap, or the new map button at the top right on a phone) opens a full-screen map of the whole coast, north up: drag to move, wheel or pinch
+  to zoom, the + / − / centre buttons, or the arrow keys and + / −. It shows you, every driver in your room (in their paint colour, with their name), the fuel pumps and the
+  places worth a stop. Click or tap a spot (or a place, a pump, a driver, or another driver's pin) to make it your destination; tap your pin again, right-click, or **Clear** to remove
+  it. Your destination is sent to the room, so the others see your pin on their map and minimap in your colour, and can tap it to head to the same place. The shortest way
+  there along the roads is worked out (a search over every drivable road, under a few milliseconds) and drawn in cyan on the map and the minimap, and redone twice a second as
+  you drive; when the spot is off the road, the last stretch is a dashed line. A chip under the location shows the name and the distance left, a mark on the minimap's rim points
+  at a destination that is out of sight, and "You have arrived" clears it. Alone, the map pauses the drive; in a room the car holds on the handbrake while it is open.
+  **Sound on / off moved from M to O.** **Fast travel** to the destination is offered only when the game runs locally (file, localhost, a home network address) or as the
+  Claude preview. The public server never shows it.
+  **Hatkhamba and the ghat.** The coastal road now turns east at the old junction and runs about 930 m to Hatkhamba Thita, as on your plan. The town, Hotel Alankar and the HP pump
+  moved with the junction, the closed NH 66 arm runs about 950 m north, and the Kolhapur (Amba) ghat hairpins are rebuilt south of the junction, on their own hill. In 1.29.0 I
+  removed the ghat instead of moving it; that was my mistake. Kasheli Beach stays on the old ghat headland, reached by the Kasheli Road from the old junction.
+  **Low graphics** (new first button, and a Low step for Textures, Plants, Resolution and Shadows in *Custom*) for phones with 4 GB of memory or less: the smallest textures, no
+  HD ground or rock sets, thinner and closer plants, no sun shadows and a lower render resolution. A phone that reports 4 GB or less starts on Low the first time.
+  **Fixes.** Other players' cars sometimes faced the wrong way after a few full turns: the server clamped the heading to ±10 rad. The heading is now wrapped on both sides
+  (needs the new `server.js`). The Kasheli deck and its steps are solid, the beach stair is closed by railings and bollards, and a pipe barrier with a bike-wide gap closes the spine
+  path. Trees, bushes and ground cover on slopes now follow the slope: they are sheared along it and sunk on the downhill side instead of standing on a flat base above the ground.
+  **Files.** `public/index.html` (about 22.1 MiB) and `server.js` changed. Upload both.
+
+- **1.29.0: Kasheli Beach (Devghali) replaces the old Kolhapur ghat on the headland south of Hatkhamba.** Built from your drone video and photos: a red laterite plateau
+  about 40 m up, its edge walled by dark columnar basalt standing in the sea (about 3,000 hexagonal columns, stepped and broken like the real cliffs), a steep red slope with
+  patches of green scrub and dark boulders above them, and in the middle a narrow cove with a small sand beach at its head. The cove's south wall has the tall sea cave at the back
+  of the beach (a big round boulder beside its mouth); its north side is a thin laterite spine that runs out to sea and carries the viewing deck: two tiers of red paving with steps,
+  metal railings and benches, a flight of steps down the spine from the plateau and a steep stair from the deck to the beach. Offshore rocks, boulders at the cliff foot and flat
+  basalt shelves round the southern point. The junction's old ghat arm now climbs on to the plateau as the Kasheli Road (about 280 m) and ends at a car park with two tea stalls
+  (green roofs), a name board and parked bikes and cars; the ambient traffic still turns into it. The ghat's hairpins, guardrails and Ghat Top Viewpoint are gone.
 - **1.28.0: the Ratnagiri Rocket has the sound of your Kawasaki Z750 recording, and E starts the engine.** The engine is cut from your recording: the starter and the catch, the idle (about 1,200 rpm), and loops from 1,200 to 12,500 rpm
   taken from the clean pull in the recording (it had no steady plateaus except the idle, so the pitch was tracked through the pull and each loop was made constant-pitch, with the engine's own pulse, rasp and noise kept).
   Closed-throttle (engine braking) loops are the same loops duller and quieter. The gear sounds are engineered: a mechanical clunk on every shift (louder than in 1.26), a quickshifter cut and
