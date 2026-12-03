@@ -162,6 +162,64 @@ a player presses **Join voice chat**.
 
 ## What is new in this version
 
+- **1.40.0: the Ratnagiri Rocket: even loudness and a clean pull-away.**
+  **Loudness.** Both sound banks are now levelled by how loud they sound (A-weighted, and through a phone speaker), not by their raw energy.
+  The ZX-10R recording's energy sat mostly under 300 Hz, which phone speakers cannot play, so the standing sound was far quieter than the riding
+  sound. Its helmet-camera rumble is filtered out and some presence added. Measured through a phone speaker, idle to a hard pull went from 18 dB apart
+  to about 7 dB, and standing revs now match riding revs.
+  **No whine.** The low range no longer comes from the idle loop sped up (that made the chipmunk whine when pulling away). It now comes from a real
+  ZX-10R pull-away in the recording (about 2,000 and 2,500 rpm), under the 1.36 Z750 sound from 3,000 rpm up. The idle loop is set to the game's
+  1,300 rpm. Where both engines play the same loops, they now run in step and cross linearly, so the change from standing to riding does not swell or phase.
+  **Pulling away.** The bike pulls away on about 4,300 rpm at full throttle (about 2,500 easy), with the clutch fully home by about 27 km/h. Before,
+  it flared to 8,600 rpm and slipped the clutch to 54 km/h. The revs climb in about a third of a second, as a loaded engine does.
+  0-100 km/h is about 0.1 s slower.
+  **Files.** `public/index.html` and `public/hq-z750.js` changed.
+
+- **1.39.0: the Ratnagiri Rocket: ZX-10R at a standstill, the 1.36 sound on the move.**
+  Standing still (idle, revving, the start, switching off) the bike uses the ZX-10R SC-Project recording from 1.38. Riding (pulling away,
+  speeding up, engine braking) and every gear change use the Z750 recording's sound from 1.36.0 again: its loops, its quickshift braps and its pops.
+  The game runs both engines at once and crossfades them by road speed between about 2 and 12 km/h, with equal-power gains so the level
+  does not dip in the middle. The gearbox tap stays as quiet as in 1.37.
+  **Files.** `public/index.html` and `public/hq-z750.js` (now holding both sound banks, about 7.5 MB) changed.
+
+- **1.38.0: the Ratnagiri Rocket sounds like a ZX-10R with an SC-Project pipe.**
+  Every sound of the bike is now cut from the owner's 6.5-minute recording of a 2024 ZX-10R with an SC-Project CR-T exhaust:
+  **Engine.** 13 loops from the cold idle (about 1,650 rpm) to the top of a hard pull (about 9,400 rpm), each pitch-locked to the inline four's
+  firing (rpm / 30) so neighbouring loops blend without beating; engine braking from the recording's own closed-throttle stretches between
+  4,100 and 6,000 rpm.
+  **Start.** The recording's cold start: cranking, the catch, the first idle. Switching off winds the idle down.
+  **Gear changes.** Eight real quickshifts (about 4,500 to 10,000 rpm) and six real auto-blip downshifts, each picked by the engine's speed at the
+  moment and pitched to it, so a low-speed shift and a high-speed one sound different. The exhaust flame goes off with the hard quickshifts.
+  **Pops.** Eleven real crackles from the overrun and the downshifts.
+  **Files.** `public/index.html` and `public/hq-z750.js` (the sound pack, now about 6.2 MB) changed.
+
+- **1.37.0: the Ratnagiri Rocket's new voice, the Bav Nadi junction, the rider's foot.**
+  **Engine sound.** The Ratnagiri Rocket now uses the owner's recording of a Triumph Street Triple 765 RS with an Arrow full system. Seven
+  loops at steady engine speeds (1,200 to 11,400 rpm) are cut from it and pitch-matched to the triple's firing (rpm / 40), so idle, pulling
+  away and high revs blend into each other smoothly, on and off the throttle. The start and the engine switching off are the recording's own.
+  45 % louder than before.
+  **Gear changes.** The gearbox tap on a bike is now a soft tick (it was as loud as the pipe). The quickshifter's brap and the downshift pops
+  still go off together with the exhaust flame.
+  **Bav Nadi junction.** The three roads overlap at the junction, and each one's edge lines and dashes ran across the others. The paint now
+  stops cleanly at the junction's edge, the middle is plain tarmac, and the blurry grey patch at the corners is red earth.
+  **Rider.** A foot put down at a stop or in reverse now sets its sole flat on the road. It used to keep the peg's angle, with the toe in the air.
+  **Files.** `public/index.html` and `public/hq-z750.js` (the sound pack, about 2.4 MB) changed.
+
+- **1.36.0: smooth turning, smarter traffic, running trains.**
+  **Smooth driving.** The car is simulated 120 times a second but drawn 30–60 times, so each frame used to jump 2 or 3 steps at random and tight
+  circles juddered. Each frame now draws the car between the last two steps, and the camera turns with it at the same rate at any frame rate.
+  **Traffic.** Vehicles still stop behind you. Stand in front of one and it honks; after 10 seconds it pulls out round you when nothing is coming
+  the other way, then pulls back in. Cut in close in front of a moving one and it flashes its headlights and gives a quick double honk. Horns
+  fade with distance and pan left and right.
+  **Trains.** A passenger train (loco and 6 blue-and-cream coaches) runs on line 1 and stops at platform 1 for 35 s. A goods train of tank
+  wagons runs through on line 3. Both run the whole line, under the NH 66 overbridge at Nivali and on. They brake and horn for a vehicle on the
+  track, and turn back at the ends of the line only when out of sight. Two-tone horn, rumble and rail clatter. The track near the camera is
+  real 3D out to 230 m (110 m on phones; it was 92 m).
+  **Fixes.** The Bhagwati Mandir gate, its round bastion, steps and stalls, the fort's bastions and the lighthouse now reach down to the ground
+  instead of floating on slopes, and no tree grows inside the bastion. The dark disc at the Bav Nadi junction is gone (it drew over cars); the
+  junction is plain road. The river is heard only on its bank, fading out by about 36 m.
+  **Files.** Only `public/index.html` changed (about 24.1 MiB).
+
 - **1.35.0: Ratnadurg Killa and the Bhagwati Mandir rebuilt.** The headland north of Mirya was redrawn from Street View along the fort road and Google's
   3D view. Its layout was traced and scaled to 0.42 so it fits between the coastal road and the sea.
   **The land.** The top is a flat plateau of red laterite with patches of dry grass, about 48 m above the sea. The edge drops in steep dark cliffs to a
